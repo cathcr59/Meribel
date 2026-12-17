@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 600 848">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7db9e8"/>
+      <stop offset="1" stop-color="#d9edf7"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6eef5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fond ciel -->
+  <rect width="600" height="840" fill="url(#sky)"/>
+
+  <!-- soleil -->
+  <circle cx="490" cy="110" r="45" fill="#ffd66b"/>
+
+  <!-- nuages -->
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="120" cy="120" rx="55" ry="18"/>
+    <ellipse cx="160" cy="110" rx="40" ry="15"/>
+    <ellipse cx="330" cy="80" rx="45" ry="14"/>
+  </g>
+
+  <!-- montagnes arrière -->
+  <polygon points="-40,430 160,220 360,430" fill="#8fa8c4"/>
+  <polygon points="240,430 430,200 620,430" fill="#a9bdd4"/>
+
+  <!-- montagnes avant (neige) -->
+  <polygon points="-40,520 130,300 320,520" fill="#f4f8fb"/>
+  <polygon points="180,520 400,260 620,520" fill="url(#snow)"/>
+  <polygon points="180,520 400,260 470,350 400,380 340,340 300,430" fill="#ffffff"/>
+
+  <!-- sommet enneigé -->
+  <polygon points="400,260 350,320 375,315 400,330 425,312 450,320" fill="#ffffff"/>
+
+  <!-- piste -->
+  <polygon points="0,840 0,520 620,520 620,840" fill="url(#snow)"/>
+
+  <!-- sapins -->
+  <g>
+    <polygon points="80,520 95,480 110,520" fill="#2f6b4f"/>
+    <polygon points="78,540 95,495 112,540" fill="#3a7d5c"/>
+    <rect x="90" y="540" width="10" height="14" fill="#6b4a2f"/>
+    <polygon points="500,520 515,478 530,520" fill="#2f6b4f"/>
+    <polygon points="498,542 515,494 532,542" fill="#3a7d5c"/>
+    <rect x="510" y="542" width="10" height="14" fill="#6b4a2f"/>
+  </g>
+
+  <!-- skieur -->
+  <g transform="translate(140,535) rotate(-12) scale(0.9)">
+    <!-- skis -->
+    <rect x="-55" y="72" width="130" height="7" rx="3" fill="#e2574c"/>
+    <!-- jambes -->
+    <rect x="10" y="40" width="9" height="34" rx="4" fill="#33507a"/>
+    <rect x="28" y="40" width="9" height="34" rx="4" fill="#33507a"/>
+    <!-- corps -->
+    <rect x="2" y="4" width="44" height="42" rx="12" fill="#e2574c"/>
+    <!-- bras + bâton -->
+    <rect x="40" y="12" width="34" height="8" rx="4" fill="#e2574c" transform="rotate(20 40 12)"/>
+    <line x1="76" y1="26" x2="88" y2="76" stroke="#7a5a3a" stroke-width="4" stroke-linecap="round"/>
+    <!-- tête -->
+    <circle cx="24" cy="-8" r="14" fill="#f2c9a0"/>
+    <!-- bonnet -->
+    <path d="M10 -10 a14 14 0 0 1 28 0 z" fill="#33507a"/>
+    <circle cx="24" cy="-24" r="5" fill="#ffffff"/>
+    <!-- lunettes -->
+    <rect x="18" y="-8" width="20" height="7" rx="3" fill="#2b2b2b"/>
+  </g>
+
+  <!-- traces de ski -->
+  <g stroke="#c9d8e4" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M60 760 q40 -12 90 -6"/>
+    <path d="M90 800 q50 -14 110 -6"/>
+    <path d="M430 770 q50 -10 100 0"/>
+  </g>
+
+  <!-- flocons -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="70" cy="200" r="4"/><circle cx="150" cy="250" r="3"/>
+    <circle cx="250" cy="180" r="4"/><circle cx="440" cy="150" r="3"/>
+    <circle cx="540" cy="230" r="4"/><circle cx="520" cy="430" r="3"/>
+  </g>
+
+  <!-- titres -->
+  <text x="300" y="650" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="bold" fill="#1f3a5f">COURCHEVEL</text>
+  <text x="300" y="695" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="4" fill="#e2574c">FORFAIT 2 JOURS</text>
+
+  <!-- bas de page -->
+  <rect x="0" y="792" width="600" height="56" fill="#1f3a5f"/>
+  <text x="300" y="822" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2" fill="#ffffff">Domaine des 3 Vallées · Valable 2 jours consécutifs</text>
+</svg>
